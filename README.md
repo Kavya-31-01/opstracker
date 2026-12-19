@@ -24,6 +24,12 @@ OpsTrack is a full-stack issue tracking and workflow management application deve
 ### 3. Issue Management
 ![Issue Management](screenshots/issue-management.png)
 
+## Known Limitations
+
+1. User authentication and role-based access are not implemented.
+2. The frontend API URL currently uses localhost for development.
+3. Search currently supports issue titles only.
+
 ## Technologies Used
 - **Frontend:** React, JavaScript, HTML, CSS
 - **Backend:** Node.js, Express.js
