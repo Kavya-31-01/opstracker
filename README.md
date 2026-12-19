@@ -13,6 +13,16 @@ OpsTrack is a full-stack issue tracking and workflow management application deve
 - Filter issues by status and priority.
 - Input validation and error handling.
 - MongoDB database integration.
+## Application Screenshots
+
+### 1. Dashboard
+![OpsTrack Dashboard](screenshots/dashboard.png)
+
+### 2. Create Issue
+![Create Issue Form](screenshots/create-issue.png)
+
+### 3. Issue Management
+![Issue Management](screenshots/issue-management.png)
 
 ## Technologies Used
 - **Frontend:** React, JavaScript, HTML, CSS
