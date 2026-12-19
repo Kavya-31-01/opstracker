@@ -111,6 +111,11 @@ New issues are assigned the default status **Open**. Their status can be updated
 CodeZero was used for:
 1. Exploring the existing MERN project architecture and understanding its frontend, backend, database, and implemented features.
 2. Preparing an implementation plan for the Create Issue feature before making changes.
+3. **Code Review and Security Analysis**
+   - Asked CodeZero to review the completed OpsTrack application.
+   - Identified potential issues related to security, validation, error handling, and deployment compatibility.
+   - Reviewed the suggested improvements and prioritized areas for future fixes.
+   - This was a read-only review; CodeZero did not modify any source files.
 
 AI-assisted suggestions were reviewed against the actual project implementation. Features were implemented and tested during development.
 
