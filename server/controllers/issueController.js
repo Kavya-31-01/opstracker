@@ -1,5 +1,5 @@
 
-const Issue = require("../models/Issue");
+const Issue = require("../models/issue");
 
 // Create a new issue
 const createIssue = async (req, res) => {
