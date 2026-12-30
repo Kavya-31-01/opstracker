@@ -31,7 +31,7 @@ const [priorityFilter, setPriorityFilter] = useState("All")
   // Fetch issues from backend
   const fetchIssues = useCallback(async () => {
     try {
-      const response = await fetch("http://localhost:5000/api/issues")
+      const response = await fetch("https://opstrack-g8mi.onrender.com/api/issues")
 
       if (!response.ok) {
         throw new Error("Failed to fetch issues")
@@ -65,7 +65,7 @@ const [priorityFilter, setPriorityFilter] = useState("All")
     try {
       setSubmitting(true)
 
-      const response = await fetch("http://localhost:5000/api/issues", {
+      const response = await fetch("https://opstrack-g8mi.onrender.com/api/issues", {
         method: "POST",
         headers: {
           "Content-Type": "application/json"
@@ -127,7 +127,7 @@ const [priorityFilter, setPriorityFilter] = useState("All")
       setSubmitting(true)
 
       const response = await fetch(
-        `http://localhost:5000/api/issues/${editId}`,
+        `https://opstrack-g8mi.onrender.com/api/issues/${editId}`,
         {
           method: "PUT",
           headers: {
@@ -182,7 +182,7 @@ const handleDelete = async (id) => {
     setMessage("")
 
     const response = await fetch(
-      `http://localhost:5000/api/issues/${id}`,
+      `https://opstrack-g8mi.onrender.com/api/issues/${id}`,
       {
         method: "DELETE"
       }
